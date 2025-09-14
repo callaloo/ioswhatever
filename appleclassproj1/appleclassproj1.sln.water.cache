@@ -1,0 +1,35 @@
+﻿<Cache>
+  <BuildMessages>
+    <Message>
+      <URL>file://</URL>
+      <Line>0</Line>
+      <Index>0</Index>
+      <Message>Local CrossBox server is only supported on macOS. Please connect to a Mac CrossBox 2 Server.</Message>
+      <Code />
+      <StartColumn>0</StartColumn>
+      <EndColumn>0</EndColumn>
+      <LineInBuildLog>7</LineInBuildLog>
+      <Type>0</Type>
+      <ProjectID>{80d36004-de88-4ea9-9804-4b31529299ec}</ProjectID>
+      <Target>Toffee-iOS</Target>
+    </Message>
+  </BuildMessages>
+  <BreakpointsEnabled>True</BreakpointsEnabled>
+  <BreakpointsEnabledWhenTesting>True</BreakpointsEnabledWhenTesting>
+  <UseBreakpointsFromAllSolutions>False</UseBreakpointsFromAllSolutions>
+  <BuildActivity>4</BuildActivity>
+  <BuildActivityGoal>Build</BuildActivityGoal>
+  <BuildActivityFailedTask />
+  <BuildActivityFailedProject />
+  <BuildLog>"C:\Program Files (x86)\RemObjects Software\Elements\Bin\EBuild.exe" --logger:fire "C:\Users\techk\Documents\RemObjects Software\Elements\Water\appleclassproj1\appleclassproj1.sln" --configuration:Debug --build --setting:TreatFixableErrorsAsWarnings=True "--xml:C:\Users\techk\Documents\RemObjects Software\Elements\Water\appleclassproj1\obj\appleclassproj1.water.xml" --no-goal --setting:80d36004-de88-4ea9-9804-4b31529299ec,DesiredDefaultArchitecture=x86_64 --setting:80d36004-de88-4ea9-9804-4b31529299ec,Device=True --setting:80d36004-de88-4ea9-9804-4b31529299ec,Simulator=False --verbosity:normal
+RemObjects EBuild. An open source build engine for Elements and beyond.
+Copyright RemObjects Software 2016-2025. All Rights Reserved. Created by marc hoffman.
+Running natively on Windows x86_64.
+Version 12.0.0.3013 (develop) built on bajor, 20250822-143651. Commit 97cf1c8.
+
+E: Local CrossBox server is only supported on macOS. Please connect to a Mac CrossBox 2 Server.
+   Project 'appleclassproj1' failed to build.
+   Solution 'appleclassproj1' failed to build project 'appleclassproj1'.</BuildLog>
+  <DebugLog />
+  <ProfilerResults />
+</Cache>

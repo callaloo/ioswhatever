@@ -1,0 +1,54 @@
+﻿<Settings>
+  <Setting Name="DebugPaneActiveTab" Type="Integer">0</Setting>
+  <Setting Name="SelectedNode" Type="String">file:///C:/Users/techk/Documents/RemObjects%20Software/Elements/Water/appleclassproj1/appleclassproj1.elements_file:///C:/Users/techk/Documents/RemObjects%20Software/Elements/Water/appleclassproj1/AppDelegate.swift</Setting>
+  <Setting Name="FolderExpanded_appleclassproj1_file:///C:/Users/techk/Documents/RemObjects%20Software/Elements/Water/appleclassproj1/appleclassproj1.elements_file:///C:/Users/techk/Documents/RemObjects%20Software/Elements/Water/appleclassproj1/" Type="Boolean">True</Setting>
+  <Setting Name="ActiveProject" Type="String">appleclassproj1</Setting>
+  <Setting Name="ActiveTarget" Type="String">Toffee-iOS</Setting>
+  <Setting Name="NavigationPaneActiveTab" Type="Integer">0</Setting>
+  <Setting Name="Window_X" Type="Double">168.8000</Setting>
+  <Setting Name="Window_Y" Type="Double">48.0000</Setting>
+  <Setting Name="Window_Width" Type="Double">1228.8000</Setting>
+  <Setting Name="Window_Height" Type="Double">691.2000</Setting>
+  <Setting Name="Window_Fullscreen" Type="Boolean">False</Setting>
+  <Setting Name="ViewMetaData" Type="Dictionary">
+    <Setting Name="file:///C:/Users/techk/Documents/RemObjects%20Software/Elements/Water/appleclassproj1/appleclassproj1.elements_file:///C:/Users/techk/Documents/RemObjects%20Software/Elements/Water/appleclassproj1/AppDelegate.swift" Type="Dictionary">
+      <Setting Name="CursorX" Type="Integer">0</Setting>
+      <Setting Name="CursorY" Type="Integer">0</Setting>
+      <Setting Name="SelectionStartLine" Type="Integer">-1</Setting>
+      <Setting Name="SelectionStartColumn" Type="Integer">0</Setting>
+      <Setting Name="SelectionEndLine" Type="Integer">0</Setting>
+      <Setting Name="SelectionEndColumn" Type="Integer">0</Setting>
+      <Setting Name="SelectionIsLinear" Type="Boolean">False</Setting>
+      <Setting Name="SelectionCursorUndecided" Type="Boolean">False</Setting>
+      <Setting Name="ScrollX" Type="Double">0.0000</Setting>
+      <Setting Name="ScrollY" Type="Double">0.0000</Setting>
+    </Setting>
+    <Setting Name="file:///C:/Users/techk/Documents/RemObjects%20Software/Elements/Water/appleclassproj1/appleclassproj1.elements_file:///C:/Users/techk/Documents/RemObjects%20Software/Elements/Water/appleclassproj1/Resources/Info.plist" Type="Dictionary">
+      <Setting Name="CursorX" Type="Integer">0</Setting>
+      <Setting Name="CursorY" Type="Integer">0</Setting>
+      <Setting Name="SelectionStartLine" Type="Integer">-1</Setting>
+      <Setting Name="SelectionStartColumn" Type="Integer">0</Setting>
+      <Setting Name="SelectionEndLine" Type="Integer">0</Setting>
+      <Setting Name="SelectionEndColumn" Type="Integer">0</Setting>
+      <Setting Name="SelectionIsLinear" Type="Boolean">False</Setting>
+      <Setting Name="SelectionCursorUndecided" Type="Boolean">False</Setting>
+      <Setting Name="ScrollX" Type="Double">0.0000</Setting>
+      <Setting Name="ScrollY" Type="Double">0.0000</Setting>
+    </Setting>
+    <Setting Name="C:\Users\techk\Documents\RemObjects Software\Elements\Water\appleclassproj1\appleclassproj1.sln---BuildLog" Type="Dictionary">
+      <Setting Name="CursorX" Type="Integer">0</Setting>
+      <Setting Name="CursorY" Type="Integer">0</Setting>
+      <Setting Name="SelectionStartLine" Type="Integer">-1</Setting>
+      <Setting Name="SelectionStartColumn" Type="Integer">0</Setting>
+      <Setting Name="SelectionEndLine" Type="Integer">0</Setting>
+      <Setting Name="SelectionEndColumn" Type="Integer">0</Setting>
+      <Setting Name="SelectionIsLinear" Type="Boolean">False</Setting>
+      <Setting Name="SelectionCursorUndecided" Type="Boolean">False</Setting>
+      <Setting Name="ScrollX" Type="Double">0.0000</Setting>
+      <Setting Name="ScrollY" Type="Double">0.0000</Setting>
+      <Setting Name="ScrolledToBottom" Type="Boolean">True</Setting>
+    </Setting>
+  </Setting>
+  <Setting Name="FolderExpanded_appleclassproj1_file:///C:/Users/techk/Documents/RemObjects%20Software/Elements/Water/appleclassproj1/appleclassproj1.elements_file:///C:/Users/techk/Documents/RemObjects%20Software/Elements/Water/appleclassproj1/Resources/" Type="Boolean">True</Setting>
+  <Setting Name="FinalOutputFileXml_file:///C:/Users/techk/Documents/RemObjects%20Software/Elements/Water/appleclassproj1/appleclassproj1.elements_Debug" Type="String">C:\Users\techk\AppData\Local\RemObjects Software\EBuild\Obj\CF964072924718EAF3CA57794771CE46B95DDC8C\Debug\FinalOutput.xml</Setting>
+</Settings>

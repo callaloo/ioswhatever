@@ -1,0 +1,20 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# RemObjects Water
+Project("{656346d9-4656-40da-a068-22d5425d4639}") = "appleclassproj1", "appleclassproj1.elements", "{80d36004-de88-4ea9-9804-4b31529299ec}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|AnyCPU = Debug|AnyCPU
+		Release|AnyCPU = Release|AnyCPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{80d36004-de88-4ea9-9804-4b31529299ec}.Debug|AnyCPU.ActiveCfg = Debug|AnyCPU
+		{80d36004-de88-4ea9-9804-4b31529299ec}.Debug|AnyCPU.Build.0 = Debug|AnyCPU
+		{80d36004-de88-4ea9-9804-4b31529299ec}.Release|AnyCPU.ActiveCfg = Release|AnyCPU
+		{80d36004-de88-4ea9-9804-4b31529299ec}.Release|AnyCPU.Build.0 = Release|AnyCPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
